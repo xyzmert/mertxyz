@@ -118,10 +118,11 @@
 
     /* Animasyonlu M Bayrağı Logo */
     .logo-wrap {
-      min-height: 162px;
+      min-height: 165px;
       display: flex;
       align-items: flex-start;
       margin-bottom: 1.35rem;
+      overflow: visible;
     }
 
     .m-flag {
@@ -135,7 +136,7 @@
     .m-flag .pole {
       width: 10px;
       height: 110px;
-      background-color: var(--accent);
+      background-color: #321c64;
     }
 
     .m-flag .m-body {
@@ -146,8 +147,11 @@
 
     .m-flag .col {
       width: 12px;
-      background-color: var(--accent);
-      animation: m-wave 0.9s steps(3) infinite;
+      background-color: #321c64;
+      animation-name: m-wave;
+      animation-duration: 0.9s;
+      animation-timing-function: steps(3);
+      animation-iteration-count: infinite;
     }
 
     .m-flag .c1 { height: 60px; animation-delay: 0s; }
@@ -164,12 +168,6 @@
       0%   { transform: translateY(0); }
       50%  { transform: translateY(6px); }
       100% { transform: translateY(-2px); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .m-flag .col {
-        animation: none;
-      }
     }
 
     .hero-title {
@@ -441,4 +439,12 @@
           <a href="https://matrix.to/#/@mertcosguner:matrix.org" target="_blank" rel="noopener noreferrer">@mertcosguner:matrix.org</a>
         </div>
       </div>
-      <div>
+      <div>&copy; <span id="year"></span> Cevher Audit and Culture &middot; mert.xyz</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
