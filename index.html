@@ -3,17 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mert — Cevher Audit and Culture</title>
+  <title>mert.xyz — Cevher Audit and Culture | İç Denetim ve Danışmanlık</title>
+  <meta
+    name="description"
+    content="Cevher Audit and Culture çatısı altında iç denetim, özel inceleme, suistimal inceleme ve önleme, etik hat kurulumu ve finansal danışmanlık hizmetleri."
+  />
+  <meta
+    name="keywords"
+    content="Cevher Audit and Culture, iç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu, finansal danışmanlık, iç kontrol, kurumsal yönetim, mert.xyz"
+  />
+  <link rel="canonical" href="https://mert.xyz/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:title" content="mert.xyz — Cevher Audit and Culture" />
+  <meta
+    property="og:description"
+    content="İç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu ve finansal danışmanlık."
+  />
+  <meta property="og:url" content="https://mert.xyz/" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Cevher Audit and Culture",
+      "url": "https://mert.xyz/",
+      "email": "mailto:mert@monemail.com",
+      "telephone": "+90-532-260-69-34",
+      "areaServed": "TR",
+      "serviceType": [
+        "İç Denetim",
+        "Özel İnceleme",
+        "Suistimal İnceleme ve Önleme",
+        "Etik Hat Kurulumu",
+        "Finansal Danışmanlık"
+      ],
+      "sameAs": [
+        "https://sunny.garden/@mert",
+        "https://matrix.to/#/@mertcosguner:matrix.org"
+      ]
+    }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <style>
     :root {
-      --bg: #f8f8f6;
-      --text: #171817;
-      --muted: #5c615e;
-      --border: #e3e4e0;
-      --accent: #133b2e;
+      --bg: #f9f9fb;
+      --surface: #ffffff;
+      --ink: #161616;
+      --muted: #5b5b66;
+      --line: #e0e0e6;
+      --accent: #321c64;
+      --accent-hover: #7542e5;
+      --link: #0060df;
+      --link-hover: #0250bb;
     }
 
     * {
@@ -25,46 +72,132 @@
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
-      color: var(--text);
+      color: var(--ink);
       line-height: 1.65;
       padding: 3.5rem 1.5rem;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 660px;
+      max-width: 700px;
       margin: 0 auto;
     }
 
     header {
-      margin-bottom: 2.5rem;
+      padding-bottom: 2.25rem;
     }
 
-    .site-tag {
-      font-size: 0.875rem;
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
       color: var(--muted);
-      margin-bottom: 0.75rem;
+      margin-bottom: 2rem;
     }
 
-    h1 {
-      font-size: 1.75rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
-      margin-bottom: 0.85rem;
+    .topbar-domain {
+      font-weight: 500;
+      color: var(--ink);
     }
 
-    .practice {
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+    .topbar-nav {
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    .topbar-nav a {
+      color: var(--muted);
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .topbar-nav a:hover {
       color: var(--accent);
     }
 
+    /* Animasyonlu M Bayrağı Logo */
+    .logo-wrap {
+      min-height: 162px;
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 1.35rem;
+    }
+
+    .m-flag {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 8px;
+      transform: scale(1.4);
+      transform-origin: top left;
+    }
+
+    .m-flag .pole {
+      width: 10px;
+      height: 110px;
+      background-color: var(--accent);
+    }
+
+    .m-flag .m-body {
+      display: flex;
+      gap: 2px;
+      height: 60px;
+    }
+
+    .m-flag .col {
+      width: 12px;
+      background-color: var(--accent);
+      animation: m-wave 0.9s steps(3) infinite;
+    }
+
+    .m-flag .c1 { height: 60px; animation-delay: 0s; }
+    .m-flag .c2 { height: 24px; margin-top: 10px; animation-delay: 0.12s; }
+    .m-flag .c3 { height: 24px; margin-top: 22px; animation-delay: 0.23s; }
+    .m-flag .c4 { height: 24px; margin-top: 10px; animation-delay: 0.35s; }
+    .m-flag .c5 { height: 60px; animation-delay: 0.47s; }
+
+    .m-flag:hover .col {
+      animation-play-state: paused;
+    }
+
+    @keyframes m-wave {
+      0%   { transform: translateY(0); }
+      50%  { transform: translateY(6px); }
+      100% { transform: translateY(-2px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .m-flag .col {
+        animation: none;
+      }
+    }
+
+    .hero-title {
+      font-size: 1.85rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      color: var(--ink);
+      margin-bottom: 0.45rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.01em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-lead {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 62ch;
+    }
+
     section {
-      padding: 2rem 0;
-      border-top: 1px solid var(--border);
+      padding: 2.15rem 0;
+      border-top: 1px solid var(--line);
     }
 
     h2 {
@@ -73,67 +206,101 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
-      margin-bottom: 1.1rem;
+      margin-bottom: 1.25rem;
     }
 
-    p {
+    .about-copy {
       font-size: 1rem;
-      color: var(--text);
+      color: var(--ink);
+      margin-bottom: 0.85rem;
     }
 
-    .muted-copy {
-      color: var(--muted);
+    .about-sub {
       font-size: 0.95rem;
-      margin-top: 0.3rem;
+      color: var(--muted);
     }
 
     .services-list {
       list-style: none;
       display: grid;
-      gap: 1.25rem;
+      gap: 1.5rem;
+    }
+
+    .service-item {
+      padding-left: 1rem;
+      border-left: 2px solid var(--line);
+      transition: border-color 0.15s ease;
+    }
+
+    .service-item:hover {
+      border-left-color: var(--accent);
+    }
+
+    .service-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .service-code {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
     }
 
     .service-title {
+      font-size: 1.025rem;
       font-weight: 600;
-      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .service-desc {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .service-scope {
+      font-size: 0.85rem;
+      color: var(--ink);
     }
 
     .contact-list {
       list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
+      display: grid;
+      gap: 0.65rem;
       font-size: 0.975rem;
     }
 
     a {
-      color: var(--text);
+      color: var(--link);
       text-decoration: none;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 1px;
+      border-bottom: 1px solid transparent;
       transition: color 0.15s ease, border-color 0.15s ease;
     }
 
     a:hover {
-      color: var(--accent);
-      border-color: var(--accent);
+      color: var(--link-hover);
+      border-bottom-color: var(--link-hover);
     }
 
     footer {
-      margin-top: 2rem;
+      margin-top: 1.5rem;
       padding-top: 1.75rem;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--line);
       font-size: 0.875rem;
       color: var(--muted);
       display: flex;
       flex-direction: column;
-      gap: 0.65rem;
+      gap: 0.75rem;
     }
 
     .social-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 1.25rem;
+      gap: 1.35rem;
     }
 
     .social-item span {
@@ -146,57 +313,122 @@
         padding: 2.25rem 1.15rem;
       }
 
-      h1 {
-        font-size: 1.5rem;
+      .hero-title {
+        font-size: 1.55rem;
       }
     }
   </style>
 </head>
 <body>
-  <main class="container">
+  <div class="container">
     <header>
-      <div class="site-tag">mert.xyz</div>
-      <h1>İç denetim profesyoneli; kontrol, risk ve kurumsal güvence odaklı çalışmalar yürütüyorum.</h1>
-      <div class="practice">Cevher Audit and Culture</div>
+      <div class="topbar">
+        <span class="topbar-domain">mert.xyz</span>
+        <nav class="topbar-nav" aria-label="Sayfa içi gezinme">
+          <a href="#hizmetler">Hizmetler</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+      </div>
+
+      <div class="logo-wrap">
+        <div class="m-flag" role="img" aria-label="Animasyonlu M bayrağı">
+          <div class="pole"></div>
+          <div class="m-body">
+            <div class="col c1"></div>
+            <div class="col c2"></div>
+            <div class="col c3"></div>
+            <div class="col c4"></div>
+            <div class="col c5"></div>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Cevher Audit and Culture</h1>
+      <div class="hero-subtitle">İç Denetim ve Kurumsal Güvence &middot; mert.xyz</div>
+      <p class="hero-lead">
+        İç denetim sektöründe çalışan bir profesyonel olarak kurumların iç kontrol mimarisini
+        güçlendiren, riskleri erken aşamada görünür kılan ve yönetim kurulları ile üst yönetime
+        güvenilir güvence sunan çalışmalar yürütüyorum.
+      </p>
     </header>
 
-    <section aria-labelledby="about-heading">
-      <h2 id="about-heading">Hakkımda</h2>
-      <p>
-        İç denetim alanında çalışan bir profesyonel olarak kurumların iç kontrol yapılarını güçlendiren,
-        süreçlerdeki kritik riskleri görünür kılan ve uygulanabilir çözümler sunan bir yaklaşım benimsiyorum.
-      </p>
-    </section>
+    <main>
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">Yaklaşım ve Kurumsal Çerçeve</h2>
+        <p class="about-copy">
+          Denetimi yalnızca geriye dönük bir uygunluk kontrolü olarak değil; süreç olgunluğunu,
+          karar kalitesini ve etik kültürü destekleyen stratejik bir güvence mekanizması olarak ele alıyorum.
+        </p>
+        <p class="about-sub">
+          Cevher Audit and Culture çatısı altında; bağımsızlık, kanıt temelli analiz, gizlilik ve
+          uygulanabilir aksiyon planları üzerine kurulu danışmanlık ve inceleme hizmetleri sunuyorum.
+        </p>
+      </section>
 
-    <section aria-labelledby="services-heading">
-      <h2 id="services-heading">Hizmetler</h2>
-      <ul class="services-list">
-        <li>
-          <div class="service-title">Özel İnceleme</div>
-          <div class="muted-copy">Kritik işlem ve süreç sapmalarında bağımsız, kanıt temelli incelemeler.</div>
-        </li>
-        <li>
-          <div class="service-title">Suistimal İnceleme ve Önleme</div>
-          <div class="muted-copy">Suistimal risklerinin değerlendirilmesi, vaka incelemeleri ve kontrol iyileştirmeleri.</div>
-        </li>
-        <li>
-          <div class="service-title">Etik Hat Kurulumu</div>
-          <div class="muted-copy">Güvenilir, erişilebilir ve kurumsal yapıya uyumlu etik hat süreçlerinin kurulması.</div>
-        </li>
-        <li>
-          <div class="service-title">Finansal Danışmanlık</div>
-          <div class="muted-copy">Finansal raporlama, kontrol tasarımı ve karar süreçlerine yönelik danışmanlık.</div>
-        </li>
-      </ul>
-    </section>
+      <section id="hizmetler" aria-labelledby="services-heading">
+        <h2 id="services-heading">Hizmet Alanları</h2>
+        <ul class="services-list">
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">01</span>
+              <span class="service-title">Özel İnceleme</span>
+            </div>
+            <p class="service-desc">
+              Olağandışı finansal veya operasyonel hareketler, süreç sapmaları, tedarik zinciri
+              anormallikleri ve yönetimin özel gündemindeki kritik konularda odaklanmış, bağımsız ve
+              denetim standartlarına uygun incelemeler.
+            </p>
+            <div class="service-scope">Kapsam: Kök neden analizi, bulgu raporlaması ve kontrol iyileştirme önerileri.</div>
+          </li>
 
-    <section aria-labelledby="contact-heading">
-      <h2 id="contact-heading">İletişim</h2>
-      <ul class="contact-list">
-        <li>E-posta: <a href="mailto:mert@monemail.com">mert@monemail.com</a></li>
-        <li>Telefon: <a href="tel:+905322606934">+90 532 260 69 34</a></li>
-      </ul>
-    </section>
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">02</span>
+              <span class="service-title">Suistimal İnceleme ve Önleme</span>
+            </div>
+            <p class="service-desc">
+              Kurumsal suistimal risklerinin haritalandırılması, kırmızı bayrakların değerlendirilmesi,
+              hassas vakaların gizlilik içinde incelenmesi ve suistimal fırsatlarını azaltan önleyici
+              kontrollerin kurgulanması.
+            </p>
+            <div class="service-scope">Kapsam: Suistimal risk değerlendirmesi, vaka inceleme desteği ve iç kontrol güçlendirme.</div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">03</span>
+              <span class="service-title">Etik Hat Kurulumu</span>
+            </div>
+            <p class="service-desc">
+              Çalışanların ve paydaşların çekinmeden bildirim yapabileceği, misillemeye karşı korumalı,
+              gizlilik esaslı ve yönetişim yapısıyla uyumlu etik hat mekanizmalarının tasarımı ve
+              operasyonel kurulumu.
+            </p>
+            <div class="service-scope">Kapsam: Politika ve prosedür kurgusu, bildirim akışı, rol/yetki ayrımı ve etik kültür desteği.</div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">04</span>
+              <span class="service-title">Finansal Danışmanlık</span>
+            </div>
+            <p class="service-desc">
+              Finansal raporlama güvenilirliği, nakit ve maliyet yönetimi, bütçe-gerçekleşme takibi ile
+              yatırım ve büyüme kararlarını destekleyen yapılandırılmış finansal danışmanlık.
+            </p>
+            <div class="service-scope">Kapsam: Finansal süreç kontrolü, raporlama disiplini ve yönetim kararlarına analitik destek.</div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="iletisim" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">İletişim</h2>
+        <ul class="contact-list">
+          <li>E-posta: <a href="mailto:mert@monemail.com">mert@monemail.com</a></li>
+          <li>Telefon: <a href="tel:+905322606934">+90 532 260 69 34</a></li>
+        </ul>
+      </section>
+    </main>
 
     <footer>
       <div class="social-row">
@@ -209,12 +441,4 @@
           <a href="https://matrix.to/#/@mertcosguner:matrix.org" target="_blank" rel="noopener noreferrer">@mertcosguner:matrix.org</a>
         </div>
       </div>
-      <div>&copy; <span id="year"></span> Cevher Audit and Culture &middot; mert.xyz</div>
-    </footer>
-  </main>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+      <div>
