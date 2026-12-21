@@ -3,42 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>mert.xyz — Cevher Audit and Culture | İç Denetim ve Danışmanlık</title>
+  <title>Mert Coşguner | İç Denetim ve Kurumsal Güvence</title>
   <meta
     name="description"
-    content="Cevher Audit and Culture çatısı altında iç denetim, özel inceleme, suistimal inceleme ve önleme, etik hat kurulumu ve finansal danışmanlık hizmetleri."
+    content="Mert Coşguner — İç denetim, özel inceleme, suistimal inceleme ve önleme, etik hat kurulumu, iç kontrol, kurumsal risk yönetimi ve finansal danışmanlık hizmetleri."
   />
   <meta
     name="keywords"
-    content="Cevher Audit and Culture, iç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu, finansal danışmanlık, iç kontrol, kurumsal yönetim, mert.xyz"
+    content="Mert Coşguner, iç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu, finansal danışmanlık, iç kontrol, kurumsal risk yönetimi, kurumsal yönetim, GIAS"
   />
   <link rel="canonical" href="https://mert.xyz/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
-  <meta property="og:title" content="mert.xyz — Cevher Audit and Culture" />
+  <meta property="og:title" content="Mert Coşguner | İç Denetim ve Kurumsal Güvence" />
   <meta
     property="og:description"
-    content="İç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu ve finansal danışmanlık."
+    content="Kurumların iç kontrol mimarisini güçlendiren, riskleri erken aşamada görünür kılan ve yönetim kurulları ile üst yönetime güvenilir güvence sunan bağımsız inceleme ve danışmanlık çalışmaları."
   />
   <meta property="og:url" content="https://mert.xyz/" />
 
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Cevher Audit and Culture",
+      "@type": "Person",
+      "name": "Mert Coşguner",
       "url": "https://mert.xyz/",
       "email": "mailto:mert@monemail.com",
       "telephone": "+90-532-260-69-34",
-      "areaServed": "TR",
-      "serviceType": [
-        "İç Denetim",
-        "Özel İnceleme",
-        "Suistimal İnceleme ve Önleme",
-        "Etik Hat Kurulumu",
-        "Finansal Danışmanlık"
-      ],
       "sameAs": [
         "https://sunny.garden/@mert",
         "https://matrix.to/#/@mertcosguner:matrix.org"
@@ -79,7 +71,7 @@
     }
 
     .container {
-      max-width: 700px;
+      max-width: 720px;
       margin: 0 auto;
     }
 
@@ -89,16 +81,11 @@
 
     .topbar {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
       font-size: 0.85rem;
       color: var(--muted);
       margin-bottom: 2rem;
-    }
-
-    .topbar-domain {
-      font-weight: 500;
-      color: var(--ink);
     }
 
     .topbar-nav {
@@ -116,12 +103,20 @@
       color: var(--accent);
     }
 
-    /* Animasyonlu M Bayrağı Logo */
+    /* Logo + Başlık Yan Yana */
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
     .logo-wrap {
-      min-height: 165px;
+      width: 96px;
+      height: 112px;
+      flex-shrink: 0;
       display: flex;
       align-items: flex-start;
-      margin-bottom: 1.35rem;
       overflow: visible;
     }
 
@@ -129,7 +124,7 @@
       display: inline-flex;
       align-items: flex-start;
       gap: 8px;
-      transform: scale(1.4);
+      transform: scale(1);
       transform-origin: top left;
     }
 
@@ -170,13 +165,19 @@
       100% { transform: translateY(-2px); }
     }
 
+    .hero-brand-text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
     .hero-title {
-      font-size: 1.85rem;
+      font-size: 2rem;
       font-weight: 600;
       letter-spacing: -0.025em;
-      line-height: 1.25;
+      line-height: 1.2;
       color: var(--ink);
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.35rem;
     }
 
     .hero-subtitle {
@@ -184,13 +185,12 @@
       font-weight: 600;
       color: var(--accent);
       letter-spacing: 0.01em;
-      margin-bottom: 1rem;
     }
 
     .hero-lead {
       font-size: 1rem;
       color: var(--muted);
-      max-width: 62ch;
+      max-width: 64ch;
     }
 
     section {
@@ -221,7 +221,7 @@
     .services-list {
       list-style: none;
       display: grid;
-      gap: 1.5rem;
+      gap: 1.6rem;
     }
 
     .service-item {
@@ -311,6 +311,11 @@
         padding: 2.25rem 1.15rem;
       }
 
+      .hero-brand {
+        gap: 1.15rem;
+        align-items: flex-start;
+      }
+
       .hero-title {
         font-size: 1.55rem;
       }
@@ -321,32 +326,35 @@
   <div class="container">
     <header>
       <div class="topbar">
-        <span class="topbar-domain">mert.xyz</span>
         <nav class="topbar-nav" aria-label="Sayfa içi gezinme">
           <a href="#hizmetler">Hizmetler</a>
           <a href="#iletisim">İletişim</a>
         </nav>
       </div>
 
-      <div class="logo-wrap">
-        <div class="m-flag" role="img" aria-label="Animasyonlu M bayrağı">
-          <div class="pole"></div>
-          <div class="m-body">
-            <div class="col c1"></div>
-            <div class="col c2"></div>
-            <div class="col c3"></div>
-            <div class="col c4"></div>
-            <div class="col c5"></div>
+      <div class="hero-brand">
+        <div class="logo-wrap">
+          <div class="m-flag" role="img" aria-label="Animasyonlu M bayrağı">
+            <div class="pole"></div>
+            <div class="m-body">
+              <div class="col c1"></div>
+              <div class="col c2"></div>
+              <div class="col c3"></div>
+              <div class="col c4"></div>
+              <div class="col c5"></div>
+            </div>
           </div>
+        </div>
+        <div class="hero-brand-text">
+          <h1 class="hero-title">Mert Coşguner</h1>
+          <div class="hero-subtitle">İç Denetim ve Kurumsal Güvence</div>
         </div>
       </div>
 
-      <h1 class="hero-title">Cevher Audit and Culture</h1>
-      <div class="hero-subtitle">İç Denetim ve Kurumsal Güvence &middot; mert.xyz</div>
       <p class="hero-lead">
-        İç denetim sektöründe çalışan bir profesyonel olarak kurumların iç kontrol mimarisini
-        güçlendiren, riskleri erken aşamada görünür kılan ve yönetim kurulları ile üst yönetime
-        güvenilir güvence sunan çalışmalar yürütüyorum.
+        Kurumların iç kontrol mimarisini güçlendiren, riskleri erken aşamada görünür kılan ve
+        yönetim kurulları ile üst yönetime güvenilir güvence sunan bağımsız inceleme ve
+        danışmanlık çalışmaları.
       </p>
     </header>
 
@@ -358,8 +366,8 @@
           karar kalitesini ve etik kültürü destekleyen stratejik bir güvence mekanizması olarak ele alıyorum.
         </p>
         <p class="about-sub">
-          Cevher Audit and Culture çatısı altında; bağımsızlık, kanıt temelli analiz, gizlilik ve
-          uygulanabilir aksiyon planları üzerine kurulu danışmanlık ve inceleme hizmetleri sunuyorum.
+          Bağımsızlık, kanıt temelli analiz, gizlilik ve uygulanabilir aksiyon planları üzerine
+          kurulu danışmanlık ve inceleme hizmetleri sunuyorum.
         </p>
       </section>
 
@@ -369,6 +377,45 @@
           <li class="service-item">
             <div class="service-header">
               <span class="service-code">01</span>
+              <span class="service-title">İç Denetim Kurulumu ve GIAS Uyumu</span>
+            </div>
+            <p class="service-desc">
+              Kurumsal ölçeğe uygun iç denetim fonksiyonunun sıfırdan kurulması, risk odaklı yıllık
+              denetim planlarının oluşturulması, iç denetim metodolojisinin Küresel İç Denetim
+              Standartları'na (GIAS) uyumlu hale getirilmesi ve dış kaynak/eş kaynak denetim desteği.
+            </p>
+            <div class="service-scope">Kapsam: İç denetim yönetmeliği, risk bazlı planlama, denetim icrası ve kalite güvence.</div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">02</span>
+              <span class="service-title">Kurumsal Risk Yönetimi (ERM)</span>
+            </div>
+            <p class="service-desc">
+              Stratejik, operasyonel, finansal ve uyum risklerinin kurum genelinde tanımlanması,
+              ölçülmesi ve önceliklendirilmesi; risk iştahı çerçevesinin belirlenmesi ve üst yönetim
+              için erken uyarı göstergelerinin (KRI) tasarlanması.
+            </p>
+            <div class="service-scope">Kapsam: Risk envanteri, etki-olasılık matrisi, azaltım aksiyonları ve yönetim raporlaması.</div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">03</span>
+              <span class="service-title">İç Kontrol Tasarımı ve Süreç Optimizasyonu</span>
+            </div>
+            <p class="service-desc">
+              COSO çerçevesine uygun iç kontrol matrislerinin oluşturulması; satın alma, stok,
+              üretim, satış ve finansal kapanış süreçlerinde görevler ayrılığı (SoD) ve onay
+              mekanizmalarının test edilip güçlendirilmesi.
+            </p>
+            <div class="service-scope">Kapsam: Süreç akış haritaları, kontrol tasarım ve etkinlik testleri, verimlilik önerileri.</div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">04</span>
               <span class="service-title">Özel İnceleme</span>
             </div>
             <p class="service-desc">
@@ -381,40 +428,54 @@
 
           <li class="service-item">
             <div class="service-header">
-              <span class="service-code">02</span>
+              <span class="service-code">05</span>
               <span class="service-title">Suistimal İnceleme ve Önleme</span>
             </div>
             <p class="service-desc">
               Kurumsal suistimal risklerinin haritalandırılması, kırmızı bayrakların değerlendirilmesi,
               hassas vakaların gizlilik içinde incelenmesi ve suistimal fırsatlarını azaltan önleyici
-              kontrollerin kurgulanması.
+              ve tespit edici kontrollerin kurgulanması.
             </p>
-            <div class="service-scope">Kapsam: Suistimal risk değerlendirmesi, vaka inceleme desteği ve iç kontrol güçlendirme.</div>
+            <div class="service-scope">Kapsam: Suistimal risk değerlendirmesi, vaka inceleme desteği ve veri analitiği ile anomali tespiti.</div>
           </li>
 
           <li class="service-item">
             <div class="service-header">
-              <span class="service-code">03</span>
-              <span class="service-title">Etik Hat Kurulumu</span>
+              <span class="service-code">06</span>
+              <span class="service-title">Etik Hat Kurulumu ve Kurumsal Kültür</span>
             </div>
             <p class="service-desc">
               Çalışanların ve paydaşların çekinmeden bildirim yapabileceği, misillemeye karşı korumalı,
-              gizlilik esaslı ve yönetişim yapısıyla uyumlu etik hat mekanizmalarının tasarımı ve
-              operasyonel kurulumu.
+              gizlilik esaslı etik hat mekanizmalarının tasarımı; etik ilkeler ve davranış kurallarının
+              kurum kültürüne entegrasyonu.
             </p>
-            <div class="service-scope">Kapsam: Politika ve prosedür kurgusu, bildirim akışı, rol/yetki ayrımı ve etik kültür desteği.</div>
+            <div class="service-scope">Kapsam: Politika ve prosedür kurgusu, bildirim akışı, rol/yetki ayrımı ve farkındalık desteği.</div>
           </li>
 
           <li class="service-item">
             <div class="service-header">
-              <span class="service-code">04</span>
-              <span class="service-title">Finansal Danışmanlık</span>
+              <span class="service-code">07</span>
+              <span class="service-title">Mevzuata Uyum ve Kurumsal Yönetim</span>
             </div>
             <p class="service-desc">
-              Finansal raporlama güvenilirliği, nakit ve maliyet yönetimi, bütçe-gerçekleşme takibi ile
-              yatırım ve büyüme kararlarını destekleyen yapılandırılmış finansal danışmanlık.
+              Yasal ve sektörel düzenlemelere uyum seviyesinin değerlendirilmesi, yönetim kurulu
+              raporlama yapısının ve komite işleyişlerinin güçlendirilmesi, üçüncü taraf (tedarikçi
+              ve iş ortağı) uyum incelemeleri.
             </p>
-            <div class="service-scope">Kapsam: Finansal süreç kontrolü, raporlama disiplini ve yönetim kararlarına analitik destek.</div>
+            <div class="service-scope">Kapsam: Uyum boşluk analizi, yetki matrisleri, politika hiyerarşisi ve yönetişim danışmanlığı.</div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">08</span>
+              <span class="service-title">Finansal Danışmanlık ve Bütçe Mimarisi</span>
+            </div>
+            <p class="service-desc">
+              Finansal raporlama güvenilirliği, nakit akışı ve maliyet yönetimi, bütçe-gerçekleşme
+              analizi ile yatırım ve büyüme kararlarını destekleyen yapılandırılmış finansal
+              danışmanlık.
+            </p>
+            <div class="service-scope">Kapsam: Finansal süreç kontrolü, bütçe kurgusu, raporlama disiplini ve analitik karar desteği.</div>
           </li>
         </ul>
       </section>
@@ -439,7 +500,7 @@
           <a href="https://matrix.to/#/@mertcosguner:matrix.org" target="_blank" rel="noopener noreferrer">@mertcosguner:matrix.org</a>
         </div>
       </div>
-      <div>&copy; <span id="year"></span> Cevher Audit and Culture &middot; mert.xyz</div>
+      <div>&copy; <span id="year"></span> Mert Coşguner</div>
     </footer>
   </div>
 
