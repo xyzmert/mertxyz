@@ -6,11 +6,11 @@
   <title>Mert Coşguner | İç Denetim ve Kurumsal Güvence</title>
   <meta
     name="description"
-    content="Mert Coşguner — İç denetim, özel inceleme, suistimal inceleme ve önleme, etik hat kurulumu, iç kontrol, kurumsal risk yönetimi ve finansal danışmanlık hizmetleri."
+    content="Mert Coşguner — İç denetim, özel inceleme, suistimal inceleme ve önleme, etik hat kurulumu, iç kontrol, kurumsal risk yönetimi, finansal danışmanlık, yapay zekâ eğitimi, RAG veri hazırlığı, eval ve veri etiketleme hizmetleri."
   />
   <meta
     name="keywords"
-    content="Mert Coşguner, iç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu, finansal danışmanlık, iç kontrol, kurumsal risk yönetimi, kurumsal yönetim, GIAS"
+    content="Mert Coşguner, iç denetim, özel inceleme, suistimal inceleme, etik hat kurulumu, finansal danışmanlık, iç kontrol, kurumsal risk yönetimi, kurumsal yönetim, GIAS, yapay zekâ eğitimi, veri etiketleme, RAG, eval, RLHF, veri kalitesi"
   />
   <link rel="canonical" href="https://mert.xyz/" />
 
@@ -50,6 +50,8 @@
       --muted: #5b5b66;
       --line: #e0e0e6;
       --accent: #321c64;
+      --accent-dark: #210340;
+      --accent-soft: #e7dfff;
       --accent-hover: #7542e5;
       --link: #0060df;
       --link-hover: #0250bb;
@@ -59,6 +61,10 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -71,7 +77,7 @@
     }
 
     .container {
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
     }
 
@@ -159,6 +165,27 @@
       animation-play-state: paused;
     }
 
+    /* Küçük Beyaz Bayrak Varyantı */
+    .m-flag--white .pole,
+    .m-flag--white .col {
+      background-color: #ffffff;
+    }
+
+    .m-flag--sm {
+      gap: 4px;
+      transform: scale(0.45);
+      transform-origin: top left;
+    }
+
+    .band-logo-slot {
+      width: 48px;
+      height: 54px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: flex-start;
+      padding-top: 0.2rem;
+    }
+
     @keyframes m-wave {
       0%   { transform: translateY(0); }
       50%  { transform: translateY(6px); }
@@ -193,8 +220,8 @@
       max-width: 64ch;
     }
 
-    section {
-      padding: 2.15rem 0;
+    section.content-section {
+      padding: 2.25rem 0;
       border-top: 1px solid var(--line);
     }
 
@@ -216,6 +243,50 @@
     .about-sub {
       font-size: 0.95rem;
       color: var(--muted);
+    }
+
+    /* Bayrak Renginde (#321c64) Tam Genişlik Ara Bölümler */
+    .flag-band-bleed {
+      position: relative;
+      left: 50%;
+      right: 50%;
+      margin-left: -50vw;
+      margin-right: -50vw;
+      width: 100vw;
+      background-color: #321c64;
+      color: #ffffff;
+      padding: 3.5rem 1.5rem;
+      margin-top: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .flag-band-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .band-statement {
+      font-size: clamp(1.5rem, 3.6vw, 2.25rem);
+      font-weight: 500;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+    }
+
+    .band-statement .line-accent {
+      color: #e7dfff;
+    }
+
+    .band-subnote {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #d9bfff;
+      max-width: 56ch;
     }
 
     .services-list {
@@ -306,7 +377,7 @@
       margin-right: 0.35rem;
     }
 
-    @media (max-width: 540px) {
+    @media (max-width: 600px) {
       body {
         padding: 2.25rem 1.15rem;
       }
@@ -318,6 +389,15 @@
 
       .hero-title {
         font-size: 1.55rem;
+      }
+
+      .flag-band-bleed {
+        padding: 2.5rem 1.15rem;
+      }
+
+      .flag-band-inner {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
       }
     }
   </style>
@@ -359,7 +439,7 @@
     </header>
 
     <main>
-      <section aria-labelledby="about-heading">
+      <section class="content-section" aria-labelledby="about-heading">
         <h2 id="about-heading">Yaklaşım ve Kurumsal Çerçeve</h2>
         <p class="about-copy">
           Denetimi yalnızca geriye dönük bir uygunluk kontrolü olarak değil; süreç olgunluğunu,
@@ -371,7 +451,34 @@
         </p>
       </section>
 
-      <section id="hizmetler" aria-labelledby="services-heading">
+      <div class="flag-band-bleed" role="region" aria-label="Vurgu bölümü">
+        <div class="flag-band-inner">
+          <div class="band-logo-slot">
+            <div class="m-flag m-flag--white m-flag--sm" role="img" aria-label="Küçük beyaz animasyonlu M bayrağı">
+              <div class="pole"></div>
+              <div class="m-body">
+                <div class="col c1"></div>
+                <div class="col c2"></div>
+                <div class="col c3"></div>
+                <div class="col c4"></div>
+                <div class="col c5"></div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="band-statement">
+              İyi işleri <span class="line-accent">anlamlı</span><br />
+              sonuçlara dönüştürelim.
+            </p>
+            <p class="band-subnote">
+              Netleştirilen riskler, sağlamlaşan iç kontroller ve sahada karşılık bulan aksiyonlarla
+              sürdürülebilir kurumsal güven.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <section id="hizmetler" class="content-section" style="border-top: none;" aria-labelledby="services-heading">
         <h2 id="services-heading">Hizmet Alanları</h2>
         <ul class="services-list">
           <li class="service-item">
@@ -477,10 +584,50 @@
             </p>
             <div class="service-scope">Kapsam: Finansal süreç kontrolü, bütçe kurgusu, raporlama disiplini ve analitik karar desteği.</div>
           </li>
+
+          <li class="service-item">
+            <div class="service-header">
+              <span class="service-code">09</span>
+              <span class="service-title">Yapay Zekâ Eğitimi, RAG ve Veri Etiketleme</span>
+            </div>
+            <p class="service-desc">
+              Alan uzmanlığı gerektiren metin, belge, finansal kayıt ve süreç verilerinin standart
+              kurallara göre etiketlenmesi; RAG (erişim destekli üretim) için bilgi tabanı ve
+              doküman hazırlığı ile model eval ve RLHF kalite kontrol süreçlerinin kurgulanması.
+            </p>
+            <div class="service-scope">Kapsam: Etiketleme kılavuzları, RAG veri ve doküman hazırlığı, eval/RLHF ve veri kalitesi güvence.</div>
+          </li>
         </ul>
       </section>
 
-      <section id="iletisim" aria-labelledby="contact-heading">
+      <div class="flag-band-bleed" role="region" aria-label="Yönetişim ilkesi">
+        <div class="flag-band-inner">
+          <div class="band-logo-slot">
+            <div class="m-flag m-flag--white m-flag--sm" role="img" aria-label="Küçük beyaz animasyonlu M bayrağı">
+              <div class="pole"></div>
+              <div class="m-body">
+                <div class="col c1"></div>
+                <div class="col c2"></div>
+                <div class="col c3"></div>
+                <div class="col c4"></div>
+                <div class="col c5"></div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="band-statement">
+              Sağlam kontrol, <span class="line-accent">açık karar</span><br />
+              ve kalıcı güven.
+            </p>
+            <p class="band-subnote">
+              Kanıta dayalı bulgular, net sorumluluk hatları ve uygulamaya dönüşen adımlarla
+              kurumların dayanıklılığını artırır.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <section id="iletisim" class="content-section" style="border-top: none;" aria-labelledby="contact-heading">
         <h2 id="contact-heading">İletişim</h2>
         <ul class="contact-list">
           <li>E-posta: <a href="mailto:mert@monemail.com">mert@monemail.com</a></li>
@@ -500,7 +647,7 @@
           <a href="https://matrix.to/#/@mertcosguner:matrix.org" target="_blank" rel="noopener noreferrer">@mertcosguner:matrix.org</a>
         </div>
       </div>
-      <div>&copy; <span id="year"></span> Mert Coşguner</div>
+      <div>&copy; <span id="year"></span> © 2026 Cevher</div>
     </footer>
   </div>
 
