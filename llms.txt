@@ -1,0 +1,25 @@
+# Mert Coşguner
+
+> İç Denetim ve Kurumsal Güvence — Bağımsız inceleme, iç kontrol, risk yönetimi, GRC ve yapay zekâ veri/değerlendirme danışmanlığı.
+
+## Web
+- Ana Sayfa: https://mert.xyz/
+
+## Hizmet Alanları
+- İç Denetim Kurulumu ve GIAS Uyumu
+- Çevik İç Denetim (Agile Internal Audit) Metodolojisi
+- GRC Yazılım Kurulum ve İmplementasyonu
+- Kurumsal Risk Yönetimi (ERM)
+- İç Kontrol Tasarımı ve Süreç Optimizasyonu
+- Özel İnceleme
+- Suistimal İnceleme ve Önleme
+- Etik Hat Kurulumu ve Kurumsal Kültür
+- Mevzuata Uyum ve Kurumsal Yönetim
+- Finansal Danışmanlık ve Bütçe Mimarisi
+- Yapay Zekâ Eğitimi, RAG ve Veri Etiketleme
+
+## İletişim
+- E-posta: mailto:mert@monemail.com
+- Telefon: tel:+905322606934
+- LinkedIn: https://www.linkedin.com/in/mertcosguner
+- Matrix: https://matrix.to/#/@mertcosguner:matrix.org
